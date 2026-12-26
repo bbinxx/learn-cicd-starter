@@ -15,7 +15,7 @@ func TestGetAPIKey(t *testing.T) {
 	}{
 		"valid ApiKey": {
 			headers: http.Header{"Authorization": []string{"ApiKey my-secret-key"}},
-			wantKey: "wrong-key",
+			wantKey: "my-secret-key",
 		},
 		"no auth header": {
 			headers:   http.Header{},
